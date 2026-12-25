@@ -1,8 +1,9 @@
-# EU rebrand notice
+# design-optimize-eu
 
-Rebrand of OpenMDAO/OpenMDAO (https://github.com/OpenMDAO/OpenMDAO) for EU private deployments.
+EU rebrand of [OpenMDAO/OpenMDAO](https://github.com/OpenMDAO/OpenMDAO), an open source multidisciplinary design optimization framework in Python.
 
-- Licence: Apache-2.0 (upstream LICENSE.txt kept unchanged in this repo).
-- Upstream copyright and attribution stay in place. No upstream notice was removed.
-- Added here: EU-REBRAND.md and eudeploy/trace_check.py (one small tool, with a self test).
-- The upstream project is not affiliated with this rebrand and does not endorse it.
+- Licence: Apache-2.0. Upstream licence and notices are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: links engineering models and runs optimization and design studies over them.
+- What changed: README title, intro and badges; this notice. Import path `openmdao` and public API are unchanged.
+- Buyer use case: EU aerospace and energy engineering teams need traceable, open design optimization.
